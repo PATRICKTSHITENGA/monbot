@@ -1,0 +1,10 @@
+[
+  {
+    "id": "promo-001",
+    "page_key": "PAGE_1",
+    "message": "Bonjour à tous. Découvrez notre nouvelle offre cette semaine.",
+    "link": "https://example.com",
+    "run_at": "2026-05-21T09:00:00Z",
+    "published": false
+  }
+]
