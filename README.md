@@ -200,3 +200,4 @@ Ce robot utilise l'API officielle Meta Graph API. Pour rester conforme :
 - respectez les permissions validées par Meta App Review ;
 - informez clairement les utilisateurs si une automatisation répond à leurs commentaires ;
 - gardez une possibilité de reprise manuelle par un humain.
+"# monbot" 
